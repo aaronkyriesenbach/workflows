@@ -48,7 +48,7 @@ jobs:
 
       # `bun publish` has no OIDC support (oven-sh/bun#22423); npm >= 11.5.1 needs Node >= 22.14.
       - name: Set up Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
